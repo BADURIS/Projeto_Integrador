@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.DS_Store
+*.log
+docker-data/
+postgres_data/
+frontend/node_modules/
+backend/node_modules/
+.gemini/
+brain/
